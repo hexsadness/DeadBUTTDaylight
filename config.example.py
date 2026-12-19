@@ -1,6 +1,6 @@
 """Example values users may copy into dbd_haptics.py while calibrating."""
 
-MONITOR_NUMBER = 2
+MONITOR_NUMBER = 1
 TESSERACT_PATH = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 INTIFACE_ADDRESS = "ws://127.0.0.1:12345"
 

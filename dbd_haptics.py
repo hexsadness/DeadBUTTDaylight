@@ -4,7 +4,7 @@ from difflib import SequenceMatcher
 import cv2, mss, numpy as np, pytesseract
 from buttplug import ButtplugClient, DeviceOutputCommand, OutputType
 
-MONITOR_NUMBER = 2
+MONITOR_NUMBER = 1
 TESSERACT_PATH = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 WINDOW_NAME = "DBD Haptics"
 INTIFACE_ADDRESS = "ws://127.0.0.1:12345"
